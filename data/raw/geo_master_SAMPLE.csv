@@ -1,0 +1,21 @@
+geo_id,pair_id,geo_name,assignment,channel,baseline_weekly_revenue_pkr,avg_order_value_pkr,planted_lift_pct,planned_spend_rate_pct
+GEO-01,1,Northgate,treatment,Search,1597019.17,3273.8,12.0,2.2
+GEO-02,1,Riverside,holdout,Search,1576331.71,3119.0,12.0,2.2
+GEO-03,2,Old Town,treatment,Search,1315957.79,3866.46,12.0,2.2
+GEO-04,2,Canal Side,holdout,Search,1278229.43,2951.27,12.0,2.2
+GEO-05,3,University,treatment,Search,1335512.32,3350.36,12.0,2.2
+GEO-06,3,Station Road,holdout,Search,1334021.47,3346.44,12.0,2.2
+GEO-07,4,Garden Town,treatment,Social,1446886.19,3368.22,8.0,2.6
+GEO-08,4,Mill Road,holdout,Social,1462767.42,3491.86,8.0,2.6
+GEO-09,5,Lakeview,treatment,Social,1226753.32,3075.53,8.0,2.6
+GEO-10,5,Harbour Road,holdout,Social,1214408.53,3245.12,8.0,2.6
+GEO-11,6,Hillcrest,treatment,Social,1302850.66,3797.1,8.0,2.6
+GEO-12,6,Valley Road,holdout,Social,1274522.0,3875.11,8.0,2.6
+GEO-13,7,Market Square,treatment,Video,1025860.55,3132.28,5.0,3.0
+GEO-14,7,Clock Tower,holdout,Video,1046371.79,3500.05,5.0,3.0
+GEO-15,8,Palm Grove,treatment,Video,1395951.56,3556.64,5.0,3.0
+GEO-16,8,Citrus Belt,holdout,Video,1359698.5,3502.99,5.0,3.0
+GEO-17,9,Brick Kiln Road,treatment,Display,1232187.18,3840.16,3.5,2.8
+GEO-18,9,Warehouse District,holdout,Display,1202468.17,3002.72,3.5,2.8
+GEO-19,10,Canal Colony,treatment,Display,1322141.98,3055.38,3.5,2.8
+GEO-20,10,Railway Colony,holdout,Display,1300702.59,3405.33,3.5,2.8

@@ -1,0 +1,18 @@
+check,status,detail
+raw = clean + quarantine,PASS,320 = 280 + 40
+quarantine duplicate_geo_week matches ledger,PASS,14 vs planted 14
+quarantine missing_revenue matches ledger,PASS,8 vs planted 8
+quarantine negative_revenue matches ledger,PASS,6 vs planted 6
+quarantine unknown_geo matches ledger,PASS,5 vs planted 5
+quarantine invalid_week matches ledger,PASS,7 vs planted 7
+clean rows = 20 geos x 14 weeks,PASS,280 clean rows
+every geo has 14 clean weeks,PASS,"min 14, max 14"
+no duplicate geo-week in clean,PASS,0 duplicates
+"clean revenue all positive, none missing",PASS,"min revenue PKR 974,668"
+clean weeks all in valid window,PASS,14 distinct weeks
+no ad spend anywhere in pre period,PASS,pre spend PKR 0
+every treatment geo-week in test has spend,PASS,"60 rows, min spend PKR 27,843"
+"holdout contamination is flagged, not hidden",PASS,2 holdout geos with spillover spend
+orders and sessions positive in clean,PASS,orders 272-586
+clicks never exceed impressions,PASS,CTR <= 100%
+each pair has one treatment and one holdout geo,PASS,10 matched pairs

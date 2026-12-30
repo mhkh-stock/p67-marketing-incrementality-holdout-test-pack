@@ -1,0 +1,4 @@
+recommendation,spend_moved_pkr,expected_incremental_revenue_change_pkr,expected_profit_change_pkr,basis
+Shift 25% of Video+Display spend to Search (constant marginal iROAS assumption),216107.6375,857962.7494807907,274548.079833853,Channel iROAS from matched-pair DiD
+Pause Video+Display entirely for one test cycle and re-measure,864430.55,-1213258.3524999954,476187.8772000015,Spend saved minus margin on lost incremental revenue
+"Pause Social for one cycle or cut spend until iROAS clears break-even, then retest clean",610151.35,-1415535.3700000034,157180.03159999888,Spend saved minus margin on lost incremental revenue

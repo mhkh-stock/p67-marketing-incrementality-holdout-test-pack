@@ -1,0 +1,11 @@
+geo_id,weight,geo_name,pair_id,channel
+GEO-16,0.1984337689420334,Citrus Belt,8,Video
+GEO-12,0.12631384658758643,Valley Road,6,Social
+GEO-04,0.12247661984442625,Canal Side,2,Search
+GEO-06,0.11317288401103603,Station Road,3,Search
+GEO-20,0.09427096771438166,Railway Colony,10,Display
+GEO-08,0.09273823313679522,Mill Road,4,Social
+GEO-02,0.0888986472676209,Riverside,1,Search
+GEO-14,0.056941195944929746,Clock Tower,7,Video
+GEO-10,0.05652204051896657,Harbour Road,5,Social
+GEO-18,0.05023179603222372,Warehouse District,9,Display

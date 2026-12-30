@@ -1,0 +1,143 @@
+{
+  "company_SAMPLE": "Okara Fresh & Home Online (fictional)",
+  "seed": 67,
+  "geos": 20,
+  "pairs": 10,
+  "pre_weeks": 8,
+  "test_weeks": 6,
+  "raw_rows": 320,
+  "clean_rows": 280,
+  "quarantined_rows": 40,
+  "quarantine_by_reason": {
+    "duplicate_geo_week": 14,
+    "invalid_week": 7,
+    "missing_revenue": 8,
+    "negative_revenue": 6,
+    "unknown_geo": 5
+  },
+  "gross_margin_assumption": 0.32,
+  "breakeven_iroas": 3.125,
+  "headline": {
+    "treat_pre": 1373381.3546250002,
+    "treat_test": 1449952.27,
+    "hold_pre": 1352614.8387499999,
+    "hold_test": 1334280.0073333334,
+    "did_per_geo_week": 94905.74679166637,
+    "counterfactual_per_geo_week": 1355046.5232083336,
+    "lift_pct": 7.003873680068101,
+    "ratio_lift_pct": 7.02610687797538,
+    "incremental_revenue_pkr": 5694344.807499982,
+    "treatment_spend_pkr": 2045064.9200000002,
+    "iroas": 2.784432294452531,
+    "incremental_profit_pkr": -222874.58160000574
+  },
+  "breakeven_lift_pct": 7.8605270071816244,
+  "pair_summary": {
+    "n_pairs": 10,
+    "mean_did": 94905.74679166665,
+    "sd_did": 62938.97473157226,
+    "se_did": 19903.05137475531,
+    "t_stat": 4.768401839732147,
+    "ci_low": 49881.919802904304,
+    "ci_high": 139929.573780429
+  },
+  "incremental_revenue_ci95_pkr": [
+    2992915.188174258,
+    8395774.42682574
+  ],
+  "placebo": {
+    "did_per_geo_week": 8906.511750000063,
+    "lift_pct": 0.6396569747347852
+  },
+  "synthetic_control": {
+    "gap_per_geo_week_pkr": 94676.17406243416,
+    "pre_rmse_pkr": 9982.90666385062,
+    "counterfactual_per_geo_week_pkr": 1355276.0959375657,
+    "lift_pct": 6.985748095626093,
+    "incremental_revenue_pkr": 5680570.44374605,
+    "top_donor": "Citrus Belt",
+    "top_weight": 0.1984337689420334
+  },
+  "sensitivity_excl_contaminated": {
+    "pairs_used": 8,
+    "did_per_geo_week": 111755.6746354166,
+    "lift_pct": 8.327744872355824,
+    "iroas": 3.31430725685097
+  },
+  "power": {
+    "sigma_pair_diff_pkr": 62279.8157480856,
+    "design_se_pkr": 10636.30342806114,
+    "mde_per_geo_week_pkr": 29798.50813950467,
+    "mde_lift_pct": 2.199076388089684,
+    "approx_power_at_observed": 0.9999999999983327
+  },
+  "contamination": {
+    "contaminated_pairs": [
+      4,
+      9
+    ],
+    "holdout_spend_pkr": 25592.690000000002,
+    "holdout_spend_share_of_treatment_pct": 1.2514365558624905,
+    "holdout_impressions": 71039,
+    "treatment_impressions": 4081207,
+    "holdout_impression_share_pct": 1.740637022331874,
+    "spillover_orders": 103
+  },
+  "channels": [
+    {
+      "channel": "Search",
+      "pairs": 3,
+      "did_per_geo_week_pkr": 170308.39361111075,
+      "lift_pct": 11.677869339778052,
+      "ratio_lift_pct": 11.721757957700474,
+      "incremental_revenue_pkr": 3065551.0849999934,
+      "treatment_spend_pkr": 570483.0199999999,
+      "iroas": 5.373606185509244,
+      "incremental_profit_pkr": 410493.32719999796,
+      "profitable": true
+    },
+    {
+      "channel": "Social",
+      "pairs": 3,
+      "did_per_geo_week_pkr": 78640.85388888908,
+      "lift_pct": 5.762724457633544,
+      "ratio_lift_pct": 5.765727412311694,
+      "incremental_revenue_pkr": 1415535.3700000034,
+      "treatment_spend_pkr": 610151.35,
+      "iroas": 2.3199741670652756,
+      "incremental_profit_pkr": -157180.03159999888,
+      "profitable": false
+    },
+    {
+      "channel": "Video",
+      "pairs": 2,
+      "did_per_geo_week_pkr": 76187.39437499992,
+      "lift_pct": 6.153584099930786,
+      "ratio_lift_pct": 6.169383362588499,
+      "incremental_revenue_pkr": 914248.732499999,
+      "treatment_spend_pkr": 439468.07999999996,
+      "iroas": 2.0803529860462198,
+      "incremental_profit_pkr": -146908.48560000025,
+      "profitable": false
+    },
+    {
+      "channel": "Display",
+      "pairs": 2,
+      "did_per_geo_week_pkr": 24917.468333333032,
+      "lift_pct": 1.9129241586918908,
+      "ratio_lift_pct": 1.9385145789453606,
+      "incremental_revenue_pkr": 299009.6199999964,
+      "treatment_spend_pkr": 424962.47000000003,
+      "iroas": 0.703614180329845,
+      "incremental_profit_pkr": -329279.3916000012,
+      "profitable": false
+    }
+  ],
+  "reallocation": {
+    "shift_25pct_video_display_to_search_pkr": 216107.6375,
+    "expected_revenue_gain_pkr": 857962.7494807907,
+    "expected_profit_gain_pkr": 274548.079833853,
+    "pause_video_display_profit_change_pkr": 476187.8772000015
+  },
+  "verification_checks": 131
+}
